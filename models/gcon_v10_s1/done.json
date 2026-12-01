@@ -1,0 +1,6 @@
+{
+  "stop_reason": "early_stop",
+  "epochs_run": 41,
+  "best_epoch": 20,
+  "best_val_dice": 0.7795214653015137
+}

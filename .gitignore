@@ -1,0 +1,22 @@
+# Data (BraTS2019, licence-restricted; ~18 GB) -- never commit
+data/
+*.npy
+*.nii
+*.nii.gz
+
+# Environment / caches
+.venv/
+__pycache__/
+*.pyc
+
+# Checkpoints (77 MB each; over GitHub's limits)
+*.pth
+*.pkl
+
+# Large raw training console logs (tqdm output); per-epoch log.csv is kept
+train_stdout.log
+
+# Local exports / backups
+results_export/
+results_export.zip
+*.bak

@@ -1,0 +1,7 @@
+config,stratum,mean,sd
+gcon,Low (1 CC),78.38073296364485,
+gcon,Med (2 CC),79.80009405658379,
+gcon,High (≥3 CC),76.3822426046242,
+agcon,Low (1 CC),77.93663301760695,
+agcon,Med (2 CC),79.98503478547701,
+agcon,High (≥3 CC),76.54160969382917,

@@ -1,0 +1,2 @@
+V,config,dice_WT_mean,dice_TC_mean,dice_ET_mean,dice_avg_mean,hd95_WT_mean,hd95_TC_mean,hd95_ET_mean,hd95_avg_mean,dice_WT_sd,dice_TC_sd,dice_ET_sd,dice_avg_sd,hd95_WT_sd,hd95_TC_sd,hd95_ET_sd,hd95_avg_sd,n_seeds
+8,gcon,0.904850861242657,0.8136386562994573,0.7605565473459405,0.8263486882960183,5.15270845561879,5.936715611350049,29.974396666966182,13.687940244645008,,,,,,,,,1.0

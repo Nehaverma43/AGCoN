@@ -1,0 +1,11 @@
+torch
+torchvision
+opencv-python
+h5py
+joblib
+pandas
+scikit-learn
+scipy
+tqdm
+matplotlib
+SimpleITK
