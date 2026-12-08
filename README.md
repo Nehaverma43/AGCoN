@@ -120,7 +120,7 @@ whatever flags you trained with, so pass the same `--use-ava --mhcgat
   python visualize.py --name agcon_run1 --use-ava True --mhcgat True --branch-specific True --num-samples 6
   ```
 
-### A genuine held-out test set
+### A genuine held-out test sets
 
 The original `train.py` only ever split data into train/val (80/20), so
 whatever was used for early-stopping/checkpoint selection was the *only*
